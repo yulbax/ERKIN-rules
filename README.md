@@ -3,7 +3,7 @@
 Catalog of rule sets, ByeDPI site lists and ByeDPI strategies for [ERKIN](https://github.com/yulbax/ERKIN).
 [Русская версия](README.ru.md)
 
-The app fetches `catalog.json` from the `release` branch once a day (ETag).
+The app fetches `catalog.json` from the `release` branch once a day (ETag). `revision` is the time of the last commit; the app ignores a catalog older than the one it ships with.
 
 ## Layout
 

@@ -3,7 +3,7 @@
 Каталог наборов правил, списков сайтов ByeDPI и стратегий ByeDPI для [ERKIN](https://github.com/yulbax/ERKIN).
 [English](README.md)
 
-Приложение раз в сутки скачивает `catalog.json` из ветки `release` (ETag).
+Приложение раз в сутки скачивает `catalog.json` из ветки `release` (ETag). `revision` — время последнего коммита; каталог старше встроенного приложение не принимает.
 
 ## Структура
 

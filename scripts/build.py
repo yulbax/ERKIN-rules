@@ -377,7 +377,18 @@ def read_countries(problems):
     return dict(sorted(countries.items()))
 
 
+def read_revision(problems):
+    result = subprocess.run(["git", "log", "-1", "--format=%ct"], cwd=ROOT, capture_output=True, text=True)
+    stamp = result.stdout.strip()
+    if result.returncode != 0 or not stamp.isdigit():
+        problems.add("revision", "needs the git history of the catalog: the last commit time is the revision")
+        return 0
+    return int(stamp)
+
+
 def check_previous(catalog, previous, problems):
+    if catalog["revision"] < previous.get("revision", 0):
+        problems.add("revision", f"{catalog['revision']} is older than the published {previous['revision']}")
     for field in ("groups", "ruleSets", "siteLists"):
         now = {entry["id"] for entry in catalog[field]}
         for entry in previous.get(field, []):
@@ -400,6 +411,7 @@ def read_catalog(base_url, previous, problems):
     order = read_site_order(site_files, problems)
     sites = [read_site_list(list_id, site_files[list_id], problems) for list_id in order]
     catalog = {
+        "revision": read_revision(problems),
         "groups": groups,
         "ruleSets": sets,
         "siteLists": [entry for entry in sites if entry is not None],
