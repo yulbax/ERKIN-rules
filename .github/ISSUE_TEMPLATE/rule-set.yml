@@ -1,0 +1,28 @@
+name: Suggest a rule set
+description: Request a rule set without a pull request
+labels: [rule set]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: Default channel
+      options: [vpn, direct, block, byedpi]
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources or domains
+      description: Links to public lists, or the domains themselves, one per line
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What it is for

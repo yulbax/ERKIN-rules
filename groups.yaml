@@ -1,0 +1,24 @@
+services:
+  en: Services
+  fa: سرویس‌ها
+  ru: Сервисы
+  tr: Hizmetler
+  uk: Сервіси
+  uz: Xizmatlar
+  zh: 服务
+ads:
+  en: Ads
+  fa: تبلیغات
+  ru: Реклама
+  tr: Reklamlar
+  uk: Реклама
+  uz: Reklama
+  zh: 广告
+telemetry:
+  en: Telemetry
+  fa: تله‌متری
+  ru: Телеметрия
+  tr: Telemetri
+  uk: Телеметрія
+  uz: Telemetriya
+  zh: 遥测

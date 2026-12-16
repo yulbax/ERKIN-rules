@@ -1,0 +1,8 @@
+name: OISD Small
+group: ads
+target: block
+author: yulbax
+page: https://oisd.nl
+sources:
+  - url: https://small.oisd.nl/domainswild
+    kind: domain

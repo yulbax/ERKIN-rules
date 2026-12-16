@@ -1,0 +1,8 @@
+name: HaGeZi Light
+group: ads
+target: block
+author: yulbax
+page: https://github.com/hagezi/dns-blocklists#light
+sources:
+  - url: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt
+    kind: domain

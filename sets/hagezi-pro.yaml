@@ -1,0 +1,8 @@
+name: HaGeZi Pro
+group: ads
+target: block
+author: yulbax
+page: https://github.com/hagezi/dns-blocklists#pro
+sources:
+  - url: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro-onlydomains.txt
+    kind: domain
