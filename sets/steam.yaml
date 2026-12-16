@@ -1,0 +1,7 @@
+name: Steam
+group: games
+target: direct
+author: yulbax
+page: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/steam.list
+sources:
+  - geosite: steam

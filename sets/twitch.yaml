@@ -1,0 +1,7 @@
+name: Twitch
+group: services
+target: byedpi
+author: yulbax
+page: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/twitch.list
+sources:
+  - geosite: twitch

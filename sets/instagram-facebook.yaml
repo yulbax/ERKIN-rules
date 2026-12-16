@@ -1,0 +1,9 @@
+name: Instagram, Facebook
+group: services
+target: vpn
+author: yulbax
+page: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/instagram.list
+sources:
+  - geosite: instagram
+  - geosite: facebook
+  - geoip: facebook

@@ -1,0 +1,10 @@
+name: Riot, Blizzard, EA, Ubisoft
+group: games
+target: direct
+author: yulbax
+page: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/riot.list
+sources:
+  - geosite: riot
+  - geosite: blizzard
+  - geosite: ea
+  - geosite: ubisoft

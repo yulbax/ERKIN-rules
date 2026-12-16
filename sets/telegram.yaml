@@ -4,7 +4,5 @@ target: vpn
 author: yulbax
 page: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/telegram.list
 sources:
-  - url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs
-    kind: domain
-  - url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs
-    kind: ipcidr
+  - geosite: telegram
+  - geoip: telegram

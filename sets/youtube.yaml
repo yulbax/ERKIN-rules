@@ -4,5 +4,4 @@ target: byedpi
 author: yulbax
 page: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/youtube.list
 sources:
-  - url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs
-    kind: domain
+  - geosite: youtube

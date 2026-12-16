@@ -6,6 +6,22 @@ services:
   uk: Сервіси
   uz: Xizmatlar
   zh: 服务
+ai:
+  en: AI
+  fa: هوش مصنوعی
+  ru: ИИ
+  tr: Yapay zekâ
+  uk: ШІ
+  uz: Sun’iy intellekt
+  zh: 人工智能
+games:
+  en: Games
+  fa: بازی‌ها
+  ru: Игры
+  tr: Oyunlar
+  uk: Ігри
+  uz: O‘yinlar
+  zh: 游戏
 ads:
   en: Ads
   fa: تبلیغات
@@ -22,3 +38,19 @@ telemetry:
   uk: Телеметрія
   uz: Telemetriya
   zh: 遥测
+russia:
+  en: Russia
+  fa: روسیه
+  ru: Россия
+  tr: Rusya
+  uk: Росія
+  uz: Rossiya
+  zh: 俄罗斯
+utilities:
+  en: Utilities
+  fa: ابزارها
+  ru: Служебное
+  tr: Araçlar
+  uk: Службове
+  uz: Xizmat vositalari
+  zh: 工具

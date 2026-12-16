@@ -1,0 +1,7 @@
+name: Epic Games
+group: games
+target: direct
+author: yulbax
+page: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/epicgames.list
+sources:
+  - geosite: epicgames

@@ -1,0 +1,7 @@
+name: MetaCubeX
+group: telemetry
+target: block
+author: yulbax
+page: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/category-telemetry.list
+sources:
+  - geosite: category-telemetry

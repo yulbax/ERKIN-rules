@@ -1,0 +1,8 @@
+name: Runet
+group: russia
+target: direct
+author: yulbax
+page: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/category-ru.list
+sources:
+  - geosite: category-ru
+  - geoip: ru

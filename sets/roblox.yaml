@@ -1,0 +1,7 @@
+name: Roblox
+group: games
+target: vpn
+author: yulbax
+page: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/roblox.list
+sources:
+  - geosite: roblox

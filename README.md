@@ -46,11 +46,11 @@ group: services
 target: vpn
 author: yulbax
 sources:
-  - url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs
-    kind: domain
-  - url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs
-    kind: ipcidr
+  - geosite: telegram
+  - geoip: telegram
 ```
+
+A set whose sources are all `geosite` / `geoip` is a preset: the app downloads nothing for it except the geo databases.
 
 ## Constraints
 

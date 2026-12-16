@@ -1,0 +1,9 @@
+name: Yandex, VK, Mail.ru
+group: russia
+target: direct
+author: yulbax
+page: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/yandex.list
+sources:
+  - geosite: yandex
+  - geosite: vk
+  - geosite: mailru

@@ -1,0 +1,7 @@
+name: MetaCubeX
+group: ads
+target: block
+author: yulbax
+page: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/category-ads-all.list
+sources:
+  - geosite: category-ads-all

@@ -1,0 +1,8 @@
+name: X (Twitter)
+group: services
+target: vpn
+author: yulbax
+page: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/twitter.list
+sources:
+  - geosite: twitter
+  - geoip: twitter

@@ -1,0 +1,7 @@
+name: Signal
+group: services
+target: vpn
+author: yulbax
+page: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/signal.list
+sources:
+  - geosite: signal

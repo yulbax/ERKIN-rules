@@ -1,0 +1,9 @@
+name: GitHub, Docker, JetBrains
+group: utilities
+target: vpn
+author: yulbax
+page: https://github.com/MetaCubeX/meta-rules-dat/blob/meta/geo/geosite/github.list
+sources:
+  - geosite: github
+  - geosite: docker
+  - geosite: jetbrains
