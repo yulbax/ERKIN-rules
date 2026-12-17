@@ -6,3 +6,4 @@ page: https://github.com/hagezi/dns-blocklists#native
 sources:
   - url: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.xiaomi-onlydomains.txt
     kind: domain
+  - geosite: xiaomi@ads
