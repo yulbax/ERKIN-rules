@@ -50,7 +50,7 @@ sources:
   - geoip: telegram
 ```
 
-A set whose sources are all `geosite` / `geoip` is a preset: the app downloads nothing for it except the geo databases.
+The app shows every set as a preset in its group. Sets made of `geosite` / `geoip` only need the geo databases; lists are downloaded when the preset is picked.
 
 ## Constraints
 
